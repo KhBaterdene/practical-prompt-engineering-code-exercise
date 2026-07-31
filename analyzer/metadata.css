@@ -1,0 +1,82 @@
+.meta {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid var(--panel-border, #26324f);
+  border-radius: 10px;
+  background: rgba(15, 22, 42, 0.65);
+  font-size: 0.85rem;
+  line-height: 1.35;
+}
+
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.65rem;
+}
+
+.meta-label {
+  color: var(--muted, #9ba8cc);
+  font-weight: 600;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.meta-model {
+  color: var(--text, #e6ebff);
+  font-weight: 600;
+}
+
+.token-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-left: auto;
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid #334364;
+  background: rgba(110, 168, 254, 0.08);
+  color: var(--muted, #9ba8cc);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+.token-badge.high {
+  border-color: rgba(125, 222, 168, 0.45);
+  background: rgba(125, 222, 168, 0.1);
+  color: #7ddea8;
+}
+
+.token-badge.medium {
+  border-color: rgba(245, 166, 35, 0.45);
+  background: rgba(245, 166, 35, 0.1);
+  color: #f5a623;
+}
+
+.token-badge.low {
+  border-color: rgba(255, 107, 122, 0.45);
+  background: rgba(255, 107, 122, 0.1);
+  color: #ff6b7a;
+}
+
+.token-confidence {
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.meta-time {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  color: var(--muted, #9ba8cc);
+  font-size: 0.78rem;
+}
+
+.meta-error {
+  color: var(--danger, #ff6b7a);
+  border-color: rgba(255, 107, 122, 0.35);
+  background: rgba(255, 107, 122, 0.08);
+}
